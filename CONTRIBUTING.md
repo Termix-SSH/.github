@@ -5,6 +5,7 @@ Thanks for helping out. This is the default guide for every Termix-SSH repo. If 
 ## Before you start
 
 - Check the open issues and pull requests first so you don't duplicate work.
+- Small features and fixes are welcome. Large features, like a new page or tool, a new protocol or an integration with another product, are closed and belong in a community plugin. [GOALS.md](https://github.com/Termix-SSH/Termix/blob/main/GOALS.md) says why.
 - For anything bigger than a small fix, open an issue first so we can agree on the approach.
 - Security problems go through the Security tab, not issues. See [SECURITY.md](https://github.com/Termix-SSH/.github/blob/main/SECURITY.md).
 - For text changes, only update the English `en.json`. Other languages are translated automatically. If an automatic translation is wrong, you can fix it in that language's file.
@@ -35,6 +36,10 @@ npm install
 - Follow the code around your change. Prettier handles formatting.
 - Keep comments short and only where they help.
 - Don't hardcode text in the UI. Use the translation files.
+
+## Plugins
+
+Start from the [plugin template](https://github.com/Termix-SSH/Termix-Plugin-Template) and submit it to the [community registry](https://github.com/Termix-SSH/Termix-Registry). There are no new official plugins.
 
 ## Getting help
 

@@ -10,7 +10,7 @@ Report it privately with Report a vulnerability on the Security tab of the repo 
 
 Please include:
 
-- What is affected (server, desktop, mobile, CLI, plugin, release process) and the version you tested
+- What is affected (server, desktop, mobile, plugin, release process) and the version you tested
 - Steps to reproduce, ideally a short proof of concept
 - What an attacker gains, and what access they need first
 
@@ -35,8 +35,8 @@ In scope:
 
 - The Termix server and its Docker images (https://github.com/Termix-SSH/Termix)
 - The desktop app on Windows, macOS and Linux, including its updater
-- The mobile app (https://github.com/Termix-SSH/Mobile) and the CLI (https://github.com/Termix-SSH/CLI)
-- Every official plugin (`Termix-SSH/Plugin-*`) and the plugin SDK `@termix-ssh/plugin-sdk`
+- The mobile app (https://github.com/Termix-SSH/Mobile)
+- The plugin SDK `@termix-ssh/plugin-sdk`, and the old official plugins (`Termix-SSH/Plugin-*`) as described under Supported versions
 - The plugin sandbox: a plugin reaching anything it was not granted is a bug
 - The plugin registry, plugin signing and the release workflows (https://github.com/Termix-SSH/Termix-Registry)
 
@@ -44,16 +44,25 @@ Out of scope:
 
 - Community plugins. Report those to their author. A problem in how the registry checks or signs them is in scope
 - Attacks that need admin rights on the Termix server, root on its machine, or a copy of its data folder and keys. Admins are trusted by design
-- Plugins an admin chose to run with Run without isolation, beyond what the plugin itself gets wrong
 - The demo at demo.termix.site, which runs in your browser on fake data
 - Denial of service by sheer volume, spam, and social engineering of maintainers or users
 - Missing headers, cookie flags or version banners without a working attack
 - Scanner or AI tool output that has not been checked by hand
-- Problems only in releases older than the latest one
+- Problems only in versions that are no longer supported
+- The retired CLI (`@termix-ssh/cli`)
 
 ## Supported versions
 
-Only the latest release of the server, the desktop app, the mobile app, the CLI and each plugin gets security fixes. Please update before reporting.
+| What                          | Security fixes                                                                           |
+| ----------------------------- | ---------------------------------------------------------------------------------------- |
+| Newest stable Termix          | Yes                                                                                      |
+| Termix 26.12                  | Only for 3 months after 27.1.0 comes out, then no                                        |
+| Older Termix versions         | No                                                                                       |
+| Newest mobile app             | Yes                                                                                      |
+| Old official plugins          | No. One with a serious hole is pulled from the registry                                 |
+| Community plugins             | Their authors decide                                                                     |
+
+Please update before reporting.
 
 ## Safe harbor
 

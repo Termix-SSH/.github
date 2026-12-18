@@ -1,65 +1,29 @@
 <div align="center">
 
-<img src="https://termix.site/img/logo.svg" width="120" alt="Termix Logo" />
+<img src="https://termix.site/img/logo.svg" width="96" alt="Termix logo" />
 
 <h1>Termix</h1>
 
-<p>Self-hosted, plugin-based server management</p>
-
-<p>
-  <a href="https://discord.gg/jVQGdvHDrf"><img alt="Discord" src="https://img.shields.io/discord/1347374268253470720?color=F39044&labelColor=1a1a1a" /></a>
-  <a href="https://donate.termix.site/"><img alt="Donate" src="https://img.shields.io/badge/Donate-Support%20Termix-F39044?style=flat&labelColor=1a1a1a" /></a>
-  <a href="https://www.bestpractices.dev/projects/16663"><img alt="OpenSSF Best Practices" src="https://img.shields.io/cii/level/16663?label=OpenSSF%20Best%20Practices&style=flat&color=F39044&labelColor=1a1a1a" /></a>
-  <a href="https://scorecard.dev/viewer/?uri=github.com/Termix-SSH/Termix"><img alt="OpenSSF Scorecard" src="https://img.shields.io/ossf-scorecard/github.com/Termix-SSH/Termix?label=OpenSSF%20Scorecard&style=flat&color=F39044&labelColor=1a1a1a" /></a>
-</p>
-
-<p>
-  <a href="https://donate.termix.site/"><img alt="Donations this month" src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=Donations%20this%20month&query=%24.fiatTotal&prefix=%24&url=https%3A%2F%2Ftermix.site%2Fdonation-snapshot.json&color=F39044&labelColor=1a1a1a" /></a>
-</p>
+<p>Connect to and look after your own servers from web, desktop and phone.</p>
 
 </div>
 
-<br />
+[Termix](https://github.com/Termix-SSH/Termix) is a free, self-hosted alternative to Termius. It has the SSH terminal, files, remote desktop, Docker, tunnels and host stats built in, and runs in the browser, as a desktop app and on your phone. Try the [demo](https://demo.termix.site/) with any username and password.
 
-## Overview
+## Repositories
 
-[Termix](https://github.com/Termix-SSH/Termix) is self-hosted, plugin-based server management. The core keeps your hosts, credentials, users and sharing, and plugins add the SSH terminal, remote desktop, file manager, Docker, metrics and more. Each official plugin lives in its own `Plugin-<Name>` repo here.
-
-Want to try it first? Use the [demo](https://demo.termix.site/). Any username and password works.
-
-<br />
+- [Termix](https://github.com/Termix-SSH/Termix): the server, web app and desktop app
+- [Mobile](https://github.com/Termix-SSH/Mobile): the iOS and Android app
+- [Docs](https://github.com/Termix-SSH/Docs): [docs.termix.site](https://docs.termix.site/)
+- [Demo](https://github.com/Termix-SSH/Demo): [demo.termix.site](https://demo.termix.site/)
+- [Termix-Registry](https://github.com/Termix-SSH/Termix-Registry): the community plugin registry, where you can [submit a plugin](https://github.com/Termix-SSH/Termix-Registry/blob/main/CONTRIBUTING.md)
+- [Termix-Plugin-Template](https://github.com/Termix-SSH/Termix-Plugin-Template): start here to write a plugin
 
 ## Links
 
-#### Info
-
-- [Docs](https://docs.termix.site/)
-- [Demo](https://demo.termix.site/)
-- [Support](https://github.com/Termix-SSH/.github/blob/main/SUPPORT.md)
-- [Discord](https://discord.gg/jVQGdvHDrf)
-- [YouTube](https://www.youtube.com/@TermixSSH)
-- [Twitter](https://x.com/TermixSSH)
-
----
-
-#### Repositories
-
-- [Termix](https://github.com/Termix-SSH/Termix)
-- [Mobile](https://github.com/Termix-SSH/Mobile)
-- [CLI](https://github.com/Termix-SSH/CLI)
-- [Docs](https://github.com/Termix-SSH/Docs)
-- [Demo](https://github.com/Termix-SSH/Demo)
-
----
-
-#### Plugins
-
-- [Plugin Registry](https://github.com/Termix-SSH/Termix-Registry), where you can [submit your plugin](https://github.com/Termix-SSH/Termix-Registry/blob/main/CONTRIBUTING.md) to the community registry
-- [Plugin Template](https://github.com/Termix-SSH/Termix-Plugin-Template)
-- [Plugin SDK](https://www.npmjs.com/package/@termix-ssh/plugin-sdk)
-- Every official plugin is listed in the [Termix README](https://github.com/Termix-SSH/Termix#plugins)
-
-<br />
+- [Discord](https://discord.gg/jVQGdvHDrf), [YouTube](https://www.youtube.com/@TermixSSH) and [X](https://x.com/TermixSSH)
+- [Getting help](https://github.com/Termix-SSH/.github/blob/main/SUPPORT.md)
+- [Donate](https://donate.termix.site/). Termix has no paid plans
 
 ## Sponsors
 
@@ -107,8 +71,6 @@ For a paid sponsor spot, email [mail@termix.site](mailto:mail@termix.site).
 
 <!-- SPONSORS:END -->
 
-<br />
-
 ## Support
 
-Every repo handles its own issues. Bugs and ideas for Termix itself go in [Termix](https://github.com/Termix-SSH/Termix/issues/new/choose), and plugin problems go in that plugin's `Plugin-<Name>` repo. [SUPPORT.md](https://github.com/Termix-SSH/.github/blob/main/SUPPORT.md) has the full list. Not sure where it goes? Open it in Termix and it will be moved. For questions, join the [Discord](https://discord.gg/jVQGdvHDrf) server.
+Bugs and small ideas go in [Termix](https://github.com/Termix-SSH/Termix/issues/new/choose), or in [Mobile](https://github.com/Termix-SSH/Mobile/issues/new/choose) for the phone app. Problems with a plugin go to its author. For questions, join the [Discord](https://discord.gg/jVQGdvHDrf) server.
