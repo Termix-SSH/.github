@@ -21,7 +21,7 @@
 
 [Termix](https://github.com/Termix-SSH/Termix) is a free, open source and self-hosted alternative to Termius. It has an SSH terminal, file manager, remote desktop, Docker, tunnels and host stats built in, and it runs in the browser, as a desktop app and on your phone. It's made for homelabbers and businesses who want one place to manage their servers.
 
-Want to try it? Check out the [demo](https://demo.termix.site/). Any username and password works.
+Want to try it? Check out the [demo](https://demo.termix.site/).
 
 <br />
 
