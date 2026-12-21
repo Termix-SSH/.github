@@ -8,7 +8,6 @@
 
 ## Checklist
 
-- [ ] It is a small change or a fix. Large features belong in a community plugin (see GOALS.md)
 - [ ] Tests pass and new code has tests
 - [ ] UI text uses t() with the English string in en.json
 - [ ] CHANGELOG.md has a line if users will notice it

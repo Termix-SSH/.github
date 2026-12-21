@@ -20,7 +20,7 @@ Tasks the roles must do:
 
 ## What Termix is for
 
-Termix has one goal: connect to and manage your servers from web, desktop and phone. [GOALS.md](https://github.com/Termix-SSH/Termix/blob/main/GOALS.md) lists what is in it, what it will not do, and the order of importance: do not break people who use it, then security, simplicity and speed.
+Termix has one goal: connect to and manage your servers from web, desktop and phone.
 
 Since 27.1.0 there are no official plugins. The main features that used to be plugins are built into Termix, and the rest are no longer maintained. Their repos are archived, never deleted, and they stay installable. One is pulled from the registry only for a serious security hole. A community developer can take one over through the registry. Everything else new is a community plugin.
 
@@ -28,9 +28,7 @@ Since 27.1.0 there are no official plugins. The main features that used to be pl
 
 Most decisions happen in the open, in issues and pull requests. A maintainer can merge a change once its checks pass. When people disagree, the lead maintainer makes the call and says why.
 
-Small features and fixes are taken. Large features, like a new page or tool, a new protocol or an integration with another product, are closed and belong in a community plugin. This keeps Termix something one person can maintain.
-
-Bigger changes get a public issue first: changing GOALS.md, removing something people use, changing what plugins can rely on (which needs 6 months notice, except for security fixes), the security policy or the signing keys.
+Bigger changes get a public issue first: removing something people use, changing what plugins can rely on (which needs 6 months notice, except for security fixes), the security policy or the signing keys.
 
 ## If someone is away
 

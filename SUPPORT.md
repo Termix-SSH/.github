@@ -15,11 +15,6 @@ The terminal, files, remote desktop, Docker, tunnels, stats, alerts, sync, impor
 Termix now, so problems with them go to the Termix repo. The old official plugins that were not built in are no longer
 maintained and their repos are archived. They are only fixed for serious security problems.
 
-## Ideas
-
-Small improvements to what Termix already does are welcome. Large new features have to be a community plugin, and
-requests for them are closed. [GOALS.md](https://github.com/Termix-SSH/Termix/blob/main/GOALS.md) says why.
-
 ## What to include in a bug report
 
 - What happened and what you expected
