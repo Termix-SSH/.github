@@ -20,7 +20,7 @@ Tasks the roles must do:
 
 ## What Termix is for
 
-Termix has one goal: connect to and look after your own servers from web, desktop and phone. [GOALS.md](https://github.com/Termix-SSH/Termix/blob/main/GOALS.md) lists what is in it, what it will not do, and the order of importance: do not break people who use it, then security, simplicity and speed.
+Termix has one goal: connect to and manage your servers from web, desktop and phone. [GOALS.md](https://github.com/Termix-SSH/Termix/blob/main/GOALS.md) lists what is in it, what it will not do, and the order of importance: do not break people who use it, then security, simplicity and speed.
 
 Since 27.1.0 there are no official plugins. The main features that used to be plugins are built into Termix, and the rest are no longer maintained. Their repos are archived, never deleted, and they stay installable. One is pulled from the registry only for a serious security hole. A community developer can take one over through the registry. Everything else new is a community plugin.
 
