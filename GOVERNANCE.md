@@ -8,8 +8,49 @@ Termix is run by a small team. This file says who decides what, who does which j
 | --------------- | ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Lead maintainer | [LukeGus](https://github.com/LukeGus) (Luke Gustafson)                             | Sets direction, has the final say, reviews and merges changes, cuts releases, handles security reports, holds the offline root signing keys.                                                                         |
 | Maintainers     | [ZacharyZcR](https://github.com/ZacharyZcR), [Xenthys](https://github.com/Xenthys) | Review and merge pull requests, triage issues and security reports, approve release runs (the `release` environment). ZacharyZcR is admin on the main repos and takes over releases and signing if the lead is away. |
-| Contributors    | Anyone                                                                             | Open issues and pull requests, write community plugins, translate, help others on Discord.                                                                                                                                     |
+| Contributors    | Anyone                                                                             | Open issues and pull requests, write community plugins, translate, help others on Discord.                                                                                                                           |
 | Bots            | Termix CI (GitHub App), Dependabot, the Triage Bot                                 | Push release commits, keep dependencies current, label and review. They act only through workflows the maintainers control.                                                                                          |
+
+## Who has access
+
+| Who        | What they can reach                                                                                   |
+| ---------- | ----------------------------------------------------------------------------------------------------- |
+| LukeGus    | Owner of the GitHub organization. Every repo and setting, CI secrets, release environments, signing   |
+|            | keys, domains, app store accounts, the package and image registries                                   |
+| ZacharyZcR | Admin on the Termix, Mobile, Docs, Termix-Registry and .github repos, approves release runs, one      |
+|            | offline root signing key                                                                              |
+| Xenthys    | Write access to Termix                                                                                |
+| P3RF3CTION | Maintain access to the private Discord support bot repo                                               |
+| Bots       | Termix CI (GitHub App) pushes release commits, Dependabot opens updates, the Triage Bot labels issues |
+
+Access is given by name, never by default. Everyone in the organization needs two factor sign in, and new members get
+no access to any repo until the lead gives it.
+
+Before anyone gets write or admin access, a secret or a signing key, the lead looks at their past work with the
+project, checks the account is theirs and uses two factor sign in, talks with the other maintainers, and gives the
+least access that does the job. Access is removed when it is no longer used.
+
+## Repositories
+
+| Repo                                                                           | What it is                                              | Status  |
+| ------------------------------------------------------------------------------ | ------------------------------------------------------- | ------- |
+| [Termix](https://github.com/Termix-SSH/Termix)                                 | Server, web app, desktop app, plugin SDK                | Active  |
+| [Mobile](https://github.com/Termix-SSH/Mobile)                                 | iOS and Android app                                     | Active  |
+| [Docs](https://github.com/Termix-SSH/Docs)                                     | docs.termix.site                                        | Active  |
+| [Termix-Registry](https://github.com/Termix-SSH/Termix-Registry)               | Plugin index, signing keys, shared release workflows    | Active  |
+| [Termix-Plugin-Template](https://github.com/Termix-SSH/Termix-Plugin-Template) | Starting point for community plugins                    | Active  |
+| [Demo](https://github.com/Termix-SSH/Demo)                                     | demo.termix.site                                        | Active  |
+| [.github](https://github.com/Termix-SSH/.github)                               | Organization files: security, governance, support       | Active  |
+| [Test-Matrix](https://github.com/Termix-SSH/Test-Matrix)                       | SSH targets the test lab connects to                    | Active  |
+| Triage-Bot, Discord-Bot, Lab, Videos                                           | Private tools for running the project, not in a release | Private |
+| [CLI](https://github.com/Termix-SSH/CLI)                                       | The old command line tool                               | Retired |
+| `Plugin-*`                                                                     | Old official plugins                                    | Retired |
+
+## Secrets
+
+Secrets are never in a repo. CI secrets live in GitHub environments limited to set branches, release secrets sit behind
+an approval, and the root signing keys stay offline. Secret scanning and push protection are on for every public repo.
+The full policy is in the [dependency and secrets docs](https://docs.termix.site/security/project-secrets).
 
 Tasks the roles must do:
 

@@ -53,14 +53,17 @@ Out of scope:
 
 ## Supported versions
 
-| What                          | Security fixes                                                                           |
-| ----------------------------- | ---------------------------------------------------------------------------------------- |
-| Newest stable Termix          | Yes                                                                                      |
-| Termix 26.12                  | Only for 3 months after 27.1.0 comes out, then no                                        |
-| Older Termix versions         | No                                                                                       |
-| Newest mobile app             | Yes                                                                                      |
-| Old official plugins          | No. One with a serious hole is pulled from the registry                                 |
-| Community plugins             | Their authors decide                                                                     |
+| What                  | Security fixes                                          |
+| --------------------- | ------------------------------------------------------- |
+| Newest stable Termix  | Yes                                                     |
+| Termix 26.12          | Only for 3 months after 27.1.0 comes out, then no       |
+| Older Termix versions | No                                                      |
+| Newest mobile app     | Yes                                                     |
+| Old official plugins  | No. One with a serious hole is pulled from the registry |
+| Community plugins     | Their authors decide                                    |
+
+Fixes go to the newest release line. A release stops getting security fixes when a newer stable release comes out,
+apart from the older lines in the table. Each fix ships as a new release.
 
 Please update before reporting.
 
@@ -83,6 +86,8 @@ Termix is free and has no paid bug bounty.
 
 ## More
 
-- Threat model, plugin sandbox and published advisories: https://docs.termix.site/security
+- What Termix protects, the plugin sandbox and published advisories: https://docs.termix.site/security
+- Threat model: https://docs.termix.site/security/threat-model
+- Dependencies and scan findings: https://docs.termix.site/security/dependencies
 - Verify a download: https://docs.termix.site/install/verify
 - Signing keys: https://docs.termix.site/install/signing-keys

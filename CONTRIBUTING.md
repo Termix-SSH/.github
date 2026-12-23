@@ -30,6 +30,12 @@ npm install
 5. Commit with a short message that starts with a type, like `feat: add host tags` or `fix: keep the sidebar open`.
 6. Open a pull request with a clear description and link any related issues.
 
+Every new feature and every bug fix adds or updates a test, where the repo has tests.
+
+By contributing you agree that your work is licensed under Apache 2.0 and that you have the right to give it, as
+[GitHub's terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#6-contributions-under-repository-license)
+say.
+
 ## Code style
 
 - Follow the code around your change. Prettier handles formatting.
