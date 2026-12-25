@@ -86,6 +86,6 @@ For a paid sponsor spot, email [mail@termix.site](mailto:mail@termix.site).
 
 ## Support
 
-- [Report bugs or ideas](https://github.com/Termix-SSH/Termix/issues/new/choose) for Termix, or in [Mobile](https://github.com/Termix-SSH/Mobile/issues/new/choose) for the phone app. Plugin problems go to the plugin's author
+- [Report bugs or request features](https://github.com/Termix-SSH/Termix/issues/new/choose) for Termix, or in [Mobile](https://github.com/Termix-SSH/Mobile/issues/new/choose) for the phone app. Plugin problems go to the plugin's author
 - [Discord](https://discord.gg/jVQGdvHDrf), [YouTube](https://www.youtube.com/@TermixSSH) and [X](https://x.com/TermixSSH)
 - [Donate](https://donate.termix.site/). Termix has no paid plans
